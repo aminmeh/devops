@@ -2,7 +2,7 @@
 set -euo pipefail
 
 # Nexus configuration
-NEXUS_HOST="${NEXUS_HOST:-192.168.40.140:8081}"
+: "${NEXUS_HOST:?Please set NEXUS_HOST (for example: repo.example.com:8081)}"
 NEXUS="http://${NEXUS_HOST}/repository"
 
 BACKUP="/root/apt-backup-$(date +%F-%H%M%S)"
